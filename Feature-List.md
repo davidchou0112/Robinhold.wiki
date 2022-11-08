@@ -15,11 +15,16 @@
 
 ## Asset/Stock Detail
 
+* Logged in users can click on individual asset/stock and view details
 
 ## Watchlist
 
-* Logged in users can view, create, edit, and delete their watchlist.
+* Logged in users can view, create, edit, and delete their watchlists.
 
 ## Asset/Stock Search
 
 * Logged in users can search stocks, exchange-traded funds, and cryptocurrencies.
+
+## Transactions
+
+* Logged in users can buy and sell asset/stocks

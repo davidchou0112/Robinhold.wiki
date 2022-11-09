@@ -2,7 +2,7 @@
 
 ## USER AUTHENTICATION/AUTHORIZATION
 
-### All endpoints that require authentication
+## All endpoints that require authentication
 
 All endpoints that require a current user to be logged in.
 
@@ -132,7 +132,7 @@ information.
     }
     ```
 
-### Sign Up a User
+## Sign Up a User
 
 Creates a new user, logs them in as the current user, and returns the current
 user's information.

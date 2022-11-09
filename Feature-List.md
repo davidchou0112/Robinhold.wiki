@@ -1,13 +1,6 @@
 
 Robinhold, a Robinhood clone, is a website for users to trade stocks, exchange-traded funds, and cryptocurrencies with zero commission. 
 
-### Dashboard + Portfolio
-
-
-
-
-
-
 ## 1. New account creation, log in, log out, and guest/demo login
 
 * Users can sign up, log in, and log out.
@@ -16,22 +9,23 @@ Robinhold, a Robinhood clone, is a website for users to trade stocks, exchange-t
 * Logged in users are directed to their home page, which displays their dashboards.
 * Logged out users are directed to the initial home page.
 
-## 2. Dashboard + Portfolio
+## 2. Dashboard + Portfolio (READ)
 
-* Logged in users can view their holdings.
+* Logged in users can view(R) their holdings.
 
-## 3. Asset/Stock Detail
+## 3. Asset/Stock Detail (READ)
 
-* Logged in users can click on individual asset/stock and view details
+* Logged in users can click on individual asset/stock and view(R) details
 
-## 4. Watchlist
+## 4. Watchlist(full CRUD)
 
-* Logged in users can view, create, edit, and delete their watchlists.
+* Logged in users can view(R), create(C), edit(U), and delete(D) their watchlists.
 
-## 5.Asset/Stock Search
+## 5.Asset/Stock Search (READ)
 
-* Logged in users can search stocks, exchange-traded funds, and cryptocurrencies.
+* Logged in users can search(R) stocks, exchange-traded funds, and cryptocurrencies.
 
-## 6. Transactions
+## 6. Transactions(full CRUD)
 
-* Logged in users can buy and sell asset/stocks
+* Logged in users can buy(C, U) and sell(U, D) asset/stocks
+* Logged in users can view(R) their current transactions. 

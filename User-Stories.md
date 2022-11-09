@@ -66,7 +66,7 @@
 ### Create Watchlist 
 
 * As a logged-in user, I want to be able to create a watchlist.
- * I can input a name for the watchlist and add various securities/cryptocurrencies to the watchlist in the future.
+  * I can input a name for the watchlist and add various securities/cryptocurrencies to the watchlist in the future.
 
 
 

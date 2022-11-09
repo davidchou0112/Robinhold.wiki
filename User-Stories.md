@@ -53,6 +53,15 @@
 * As a logged-in user, I want to be able to be on my main page where I can view my portfolio as a line graph that represents my holding earning fluctuations. 
 
 
+### Update Portfolio - buy and sell stock
+
+* As a logged-in user, I want to be able to buy and sell stocks, and expect my portfolio & purchasing power to be updated accordingly.
+* As a logged-in user, I want to be able to add funds to my account, and expect the purchasing power to be updated accordingly.
+
+
+
+
+
 ## Asset/Stock Detail
 
 ### Read/display Asset/Stock Detail
@@ -75,6 +84,7 @@
 * Moreover, Watchlists are also can be read/displayed on the stock detail page as I wish to add a particular stock to a watchlist.
 
 ### Update Watchlist
+
 * As a logged-in user, I want to be able to update my watchlist when I click on the update button.
   * so that I can change my watchlist name.
 * Add item to my watchlist
@@ -82,14 +92,18 @@
 
 
 ### Delete Watchlist
+
 * As a logged-in user, I want to be able to delete my watchlist when clicking on the delete button.
 * Delete items in my watchlist
   *  As a logged-in user, I also want to be able to delete a particular security/cryptocurrency item from my watchlist.
 
 
+## Asset/Stock Search
+
+* as a logged-in user, I want to be able to search for stocks in the search bar and expect the suggested stocks to appear, and when clicked, direct to the respective stock detail page.
 
 
 
+## Transactions 
 
-
-
+* as a logged-in user, I want to be able to buy and sell stocks and expect my portfolio & purchasing power to be updated accordingly.

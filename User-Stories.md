@@ -66,7 +66,28 @@
 ### Create Watchlist 
 
 * As a logged-in user, I want to be able to create a watchlist.
-  * I can input a name for the watchlist and add various securities/cryptocurrencies to the watchlist in the future.
+  * I can input a name for the watchlist and add various securities/cryptocurrencies to the watchlist.
+
+
+### Read/Display Watchlist 
+
+* As a logged-in user, I want to be able to see the watchlists I created on the main page(portfolio/dashboard page).
+* Moreover, Watchlists are also can be read/displayed on the stock detail page as I wish to add a particular stock to a watchlist.
+
+### Update Watchlist
+* As a logged-in user, I want to be able to update my watchlist when I click on the update button.
+  * so that I can change my watchlist name.
+* Add item to my watchlist
+  * As a logged-in user, I also want to be able to add stock to my watchlist when I am on that stock page. 
+
+
+### Delete Watchlist
+* As a logged-in user, I want to be able to delete my watchlist when clicking on the delete button.
+* Delete items in my watchlist
+  *  As a logged-in user, I also want to be able to delete a particular security/cryptocurrency item from my watchlist.
+
+
+
 
 
 

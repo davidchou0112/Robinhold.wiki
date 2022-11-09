@@ -50,6 +50,25 @@
 
 ### Read/display Portfolio/dashboard
 
-* As a logged-in user, I want to be able to be on my main page where I can view my portfolio as a line graph that represents my earning changes 
+* As a logged-in user, I want to be able to be on my main page where I can view my portfolio as a line graph that represents my holding earning fluctuations. 
+
+
+## Asset/Stock Detail
+
+### Read/display Asset/Stock Detail
+
+* As a logged-in user, I want to be able to access the stock/asset detail page when I either click on the stock in the watchlist or use the search functionality.
+
+
+
+## Watchlist 
+
+### Create Watchlist 
+
+* As a logged-in user, I want to be able to create a watchlist.
+ * I can input a name for the watchlist and add various securities/cryptocurrencies to the watchlist in the future.
+
+
+
 
 

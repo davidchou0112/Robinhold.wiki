@@ -1,7 +1,7 @@
 
 Robinhold, a Robinhood clone, is a website for users to trade stocks, exchange-traded funds, and cryptocurrencies with zero commission. 
 
-## 1. New account creation, login, log out, and guest/demo log in
+## 1. New account creation, login, log out, and demo login
 
 * Users can sign up, log in, and log out.
 * Users can use a demo log-in to try the site.

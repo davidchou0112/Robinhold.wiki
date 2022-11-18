@@ -94,8 +94,7 @@
 ### Delete Watchlist
 
 * As a logged-in user, I want to be able to delete my watchlist when clicking on the delete button.
-* Delete items in my watchlist
-  *  As a logged-in user, I also want to be able to delete a particular security/cryptocurrency item from my watchlist.
+
 
 
 ## Asset/Stock Search

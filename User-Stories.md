@@ -94,6 +94,7 @@
 ### Delete Watchlist
 
 * As a logged-in user, I want to be able to delete my watchlist when clicking on the delete button.
+  * As a logged-in user, I want to be able to delete a stock item from my watchlist when clicking on the delete button.
 
 
 
